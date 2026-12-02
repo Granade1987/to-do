@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796196087924,
+    "title": "Frame maken OUTLET",
+    "description": "",
+    "status": "Open",
+    "assigned_to": "Luca",
+    "created_at": "2026-12-02T07:21:27.924Z",
+    "closed_at": null
+  },
+  {
     "id": 1795423541109,
     "title": "Cyberweek template maken",
     "description": "Layout, van voor prijs",
