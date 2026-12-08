@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796738475447,
+    "title": "donderdag shoot",
+    "description": "bestsellers",
+    "status": "Open",
+    "assigned_to": "Luca",
+    "created_at": "2026-12-08T14:01:15.447Z",
+    "closed_at": null
+  },
+  {
     "id": 1796738434163,
     "title": "Banner outlet Kerst",
     "description": "",
